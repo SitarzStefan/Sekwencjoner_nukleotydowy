@@ -1,0 +1,33 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Sekwencjoner_nukleotydowy.MainWindow"
+        Width="400"
+        Height="350"
+        Title="Sekwencjoner DNA">
+
+    <StackPanel Margin="20" Spacing="10">
+
+        <TextBlock Text="Wprowadz sekwencje DNA (A, C, G, T):"
+                   FontWeight="Bold"/>
+
+        <TextBox Name="InputDNA"
+                 Height="30"
+                 Watermark="np. ACGTACGTAAAA"/>
+
+        <Button Content="Analizuj"
+                Click="ButtonClicked"
+                Height="35"/>
+
+        <TextBlock Text="Wynik:"
+                   Margin="0,10,0,0"
+                   FontWeight="Bold"/>
+
+        <ScrollViewer Height="180">
+            <TextBox Name="Output"
+                     AcceptsReturn="True"
+                     IsReadOnly="True"/>
+        </ScrollViewer>
+
+    </StackPanel>
+
+</Window>
